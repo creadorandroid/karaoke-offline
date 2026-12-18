@@ -1,0 +1,17 @@
+COMO OBTENER EL APK SIN INSTALAR ANDROID STUDIO
+
+1. En una computadora, entrá a https://github.com y creá una cuenta gratuita o iniciá sesión.
+2. Creá un repositorio nuevo con el nombre KaraokeOffline. Puede ser Private o Public.
+3. En el repositorio, elegí Add file > Upload files.
+4. Descomprimí este ZIP en tu computadora. Abrí la carpeta KaraokeOffline y seleccioná TODO lo que está dentro, incluida la carpeta oculta .github. Arrastrá esos archivos y carpetas a GitHub.
+5. Presioná Commit changes.
+6. Abrí la pestaña Actions. Si aparece un aviso para habilitar workflows, aceptalo.
+7. Entrá en "Crear APK de Karaoke Offline" y abrí la ejecución más reciente que figure en verde (Success).
+8. Bajá hasta Artifacts y descargá KaraokeOffline-APK.
+9. Descomprimí ese archivo. Encontrarás app-debug.apk.
+10. Enviá app-debug.apk al celular Android y abrilo para instalarlo. Si Android lo solicita, autorizá instalar aplicaciones desde esa fuente.
+
+IMPORTANTE
+- La compilación en GitHub necesita Internet. Una vez instalada, la app reproduce archivos locales sin datos móviles ni Wi-Fi.
+- No compartas tu contraseña de GitHub con nadie.
+- Si la compilación falla, abrí la ejecución y copiá el mensaje de error para poder ayudarte.
